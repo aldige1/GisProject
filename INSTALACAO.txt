@@ -1,0 +1,90 @@
+═══════════════════════════════════════════════════════════════════════
+  INSTALAÇÃO DO PLUGIN SISTEMA DUAT COMPLETO
+═══════════════════════════════════════════════════════════════════════
+
+📦 PASSO A PASSO COMPLETO
+
+1️⃣ EXTRAIR O ZIP
+   ✓ Extraia o arquivo sistema_duat_completo.zip
+   ✓ Você terá uma pasta chamada "sistema_duat_completo"
+
+2️⃣ COPIAR PARA PASTA DE PLUGINS
+
+   WINDOWS:
+   ────────
+   Caminho: C:\Users\[SEU_USUARIO]\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins\
+
+   ATALHO RÁPIDO:
+   1. Pressione: Windows + R
+   2. Cole: %APPDATA%\QGIS\QGIS3\profiles\default\python\plugins
+   3. Enter
+   4. Cole a pasta "sistema_duat_completo" aqui
+
+3️⃣ ATIVAR NO QGIS
+
+   1. Abra o QGIS
+   2. Menu: Plugins → Manage and Install Plugins
+   3. Aba: "Installed" (Instalados)
+   4. Procure: "Sistema DUAT Completo"
+   5. Marque a caixa ✅
+   6. Feche
+
+4️⃣ VERIFICAR
+
+   Você deve ver:
+   ✓ Barra de ferramentas "Sistema DUAT"
+   ✓ Menu: Plugins → Sistema DUAT Completo
+   ✓ Ícones: 🏠 📋 👥 ⏸️ ❓
+
+═══════════════════════════════════════════════════════════════════════
+
+🚀 PRIMEIRO USO
+
+1. Clique em 🏠 "Iniciar Sistema DUAT"
+2. Mensagem confirma criação de 7 camadas
+3. Entre no modo de edição (✏️)
+4. Selecione camada "Parcelas_DUAT"
+5. Desenhe polígono no mapa
+6. Dialog de regime aparece
+7. Formulário completo abre
+8. Preencha tudo
+9. Clique "💾 Guardar"
+10. Pronto! ✅
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST
+
+□ Plugin extraído
+□ Pasta copiada para local correto
+□ Nome correto: "sistema_duat_completo"
+□ QGIS reiniciado (se necessário)
+□ Plugin ativado em "Manage Plugins"
+□ Barra de ferramentas visível
+□ Menu disponível
+□ Teste: Desenhar parcela funciona
+
+═══════════════════════════════════════════════════════════════════════
+
+🔧 RESOLUÇÃO DE PROBLEMAS
+
+❌ Plugin não aparece na lista?
+   → Verifique nome da pasta
+   → Verifique caminho correto
+   → Reinicie o QGIS
+
+❌ Erro ao ativar?
+   → Abra Python Console (Ctrl+Alt+P)
+   → Veja mensagens de erro
+   → Verifique todos os arquivos copiados
+
+❌ Formulário não abre?
+   → Clique "Iniciar Sistema" primeiro
+   → Entre no modo de edição
+   → Selecione camada correta
+
+═══════════════════════════════════════════════════════════════════════
+
+📞 SUPORTE: sigit@gov.mz
+
+🎉 BOM TRABALHO!

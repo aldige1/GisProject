@@ -1,0 +1,20 @@
+-- Conectar
+psql -U postgres -d gciepv5
+
+-- Ver quantas parcelas existem
+SELECT COUNT(*) FROM parcelas;
+
+-- Ver quantos titulares existem
+SELECT COUNT(*) FROM titulares;
+
+-- Ver quantos processos existem
+SELECT COUNT(*) FROM processos_duat;
+
+-- Ver províncias
+SELECT * FROM geo_provincias;
+
+-- Ver últimos processos criados
+SELECT numero_processo, fase_atual, data_entrada 
+FROM processos_duat 
+ORDER BY data_entrada DESC 
+LIMIT 5;

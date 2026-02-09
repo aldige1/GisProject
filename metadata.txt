@@ -1,0 +1,24 @@
+[general]
+name=Sistema DUAT Completo
+qgisMinimumVersion=3.0
+description=Sistema completo de gestão de processos DUAT com integração total à base de dados SiGIT
+version=2.0
+author=SIGIT - Moçambique
+email=sigit@gov.mz
+
+about=Plugin profissional para gestão completa de processos DUAT. Interface 100% responsiva com 6 abas completas: Parcela, Titularidade (busca + novo), Caracterização, Frações, Anexos e Processos DUAT. Design idêntico ao sistema oficial.
+
+tags=DUAT, cadastro, propriedade, Moçambique, land management, SiGIT
+
+category=Plugins
+icon=icon.png
+
+experimental=False
+deprecated=False
+
+changelog=
+    2.0 - Versão completa
+    - Interface 100% responsiva
+    - Sistema completo de titulares
+    - 6 abas funcionais
+    - Integração com BD SiGIT v4.2
